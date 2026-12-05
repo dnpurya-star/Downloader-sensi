@@ -5,191 +5,215 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#080808">
+<meta name="description" content="دانلود رسمی برنامه FREE STYLE SENSI برای تنظیم حساسیت فری فایر">
 <title>FREE STYLE SENSI | دانلود رسمی</title>
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Tahoma,Arial;background:#080808;color:white;line-height:1.8}
+body{
+  font-family:Tahoma,Arial,sans-serif;
+  background:#080808;color:white;line-height:1.8
+}
 .container{width:92%;max-width:950px;margin:auto}
-header{text-align:center;padding:22px;border-bottom:1px solid #292929}
-.logo{font-size:25px;font-weight:900;color:#ff3030;text-shadow:0 0 15px #ff2020}
+header{
+  text-align:center;padding:22px;
+  border-bottom:1px solid #292929
+}
+.logo{
+  font-size:25px;font-weight:900;color:#ff3030;
+  text-shadow:0 0 15px #ff2020
+}
 .hero{text-align:center;padding:60px 10px 40px}
-.tag{display:inline-block;border:1px solid #ff3030;color:#ff5555;padding:4px 15px;border-radius:30px;font-size:12px;margin-bottom:20px}
+.tag{
+  display:inline-block;border:1px solid #ff3030;
+  color:#ff5555;padding:4px 15px;border-radius:30px;
+  font-size:12px;margin-bottom:20px
+}
 h1{font-size:clamp(30px,7vw,48px);line-height:1.5}
 h1 span{color:#ff3030;text-shadow:0 0 20px #ff2020}
-.description{color:#aaa;max-width:550px;margin:18px auto 25px}
-.download{display:inline-block;background:#ed2525;color:white;text-decoration:none;padding:13px 35px;border-radius:12px;font-weight:bold;box-shadow:0 0 22px #ed252555;transition:.2s}
+.description{
+  color:#aaa;max-width:550px;margin:18px auto 25px
+}
+.download{
+  display:inline-block;background:#ed2525;color:white;
+  text-decoration:none;padding:13px 35px;border-radius:12px;
+  font-weight:bold;box-shadow:0 0 22px #ed252555;
+  transition:.2s;border:0;cursor:pointer;font-size:16px
+}
 .download:hover{background:#ff4545;transform:translateY(-3px)}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 35px}
-.stat{background:#141414;border:1px solid #292929;border-radius:14px;padding:18px 8px;text-align:center}
-.stat strong{display:block;font-size:23px;color:#ff3838;direction:ltr}
+.download:disabled{opacity:.6;cursor:wait}
+.stats{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  gap:12px;margin:20px 0 35px
+}
+.stat{
+  background:#141414;border:1px solid #292929;
+  border-radius:14px;padding:18px 8px;text-align:center
+}
+.stat strong{
+  display:block;font-size:23px;color:#ff3838;direction:ltr
+}
 .stat small{color:#aaa;font-size:12px}
-section{margin:25px 0;background:#111;border:1px solid #292929;border-radius:16px;padding:24px}
+section{
+  margin:25px 0;background:#111;border:1px solid #292929;
+  border-radius:16px;padding:24px
+}
 h2{color:#ff3838;margin-bottom:12px;font-size:20px}
-.features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.features{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:12px
+}
 .feature{background:#191919;padding:15px;border-radius:10px;color:#ddd}
 .steps{color:#ccc;padding-right:20px}
 .steps li{margin:8px 0}
-.status{color:#aaa;text-align:center;font-size:12px;margin-top:12px}
+.status{text-align:center;color:#aaa;font-size:12px;margin-top:12px}
 footer{text-align:center;padding:30px 10px;color:#777;font-size:12px}
 @media(max-width:550px){
-.stats{grid-template-columns:1fr}
-.features{grid-template-columns:1fr}
-.hero{padding-top:45px}
+  .stats{grid-template-columns:1fr}
+  .features{grid-template-columns:1fr}
+  .hero{padding-top:45px}
 }
 </style>
 </head>
 
 <body>
+
 <header>
-<div class="container">
-<div class="logo">FREE STYLE SENSI</div>
-</div>
+  <div class="container">
+    <div class="logo">FREE STYLE SENSI</div>
+  </div>
 </header>
 
 <main class="container">
 
-<div class="hero">
-<div class="tag">نسخه رسمی برنامه</div>
-<h1>تنظیم حساسیت <span>فری فایر</span></h1>
+  <div class="hero">
+    <div class="tag">نسخه رسمی برنامه</div>
 
-<p class="description">
-با FREE STYLE SENSI حساسیت مناسب گوشی خودت را پیدا کن
-و تنظیمات مخصوص بازی Free Fire را بساز.
-</p>
+    <h1>تنظیم حساسیت <span>فری فایر</span></h1>
 
-<a class="download"
-id="downloadBtn"
-href="https://github.com/dnpurya-star/Downloader-sensi/releases/latest/download/Sensi.apk">
-⬇ دانلود برنامه
-</a>
+    <p class="description">
+      با FREE STYLE SENSI حساسیت مناسب گوشی خودت را پیدا کن
+      و تنظیمات مخصوص بازی Free Fire را بساز.
+    </p>
 
-<div class="status" id="status">در حال بررسی آخرین نسخه...</div>
-</div>
+    <button class="download" id="downloadBtn">
+      ⬇ دانلود برنامه
+    </button>
 
-<div class="stats">
-<div class="stat">
-<strong id="downloads">—</strong>
-<small>تعداد دانلودهای Release</small>
-</div>
+    <div class="status" id="status">
+      در حال اتصال به شمارنده...
+    </div>
+  </div>
 
-<div class="stat">
-<strong id="version">1.0.0</strong>
-<small>آخرین نسخه</small>
-</div>
+  <div class="stats">
+    <div class="stat">
+      <strong id="downloads">—</strong>
+      <small>تعداد درخواست‌های دانلود</small>
+    </div>
 
-<div class="stat">
-<strong id="releaseDate">—</strong>
-<small>تاریخ انتشار</small>
-</div>
-</div>
+    <div class="stat">
+      <strong id="version">1.0.0</strong>
+      <small>نسخه برنامه</small>
+    </div>
 
-<section>
-<h2>⭐ امکانات برنامه</h2>
-<div class="features">
-<div class="feature">🎯 تنظیم حساسیت هدشات</div>
-<div class="feature">📱 پشتیبانی از مدل‌های مختلف گوشی</div>
-<div class="feature">💾 ذخیره تصویر تنظیمات سنس</div>
-<div class="feature">🌐 زبان فارسی و انگلیسی</div>
-<div class="feature">🎮 مناسب Free Fire و Free Fire MAX</div>
-<div class="feature">⚙️ تنظیم مقادیر از ۰ تا ۲۰۰</div>
-</div>
-</section>
+    <div class="stat">
+      <strong id="releaseDate">2026</strong>
+      <small>سال انتشار</small>
+    </div>
+  </div>
 
-<section>
-<h2>📥 آموزش نصب</h2>
-<ol class="steps">
-<li>روی دکمه دانلود برنامه بزن.</li>
-<li>بعد از دانلود، فایل APK را باز کن.</li>
-<li>در صورت نیاز اجازه نصب از این منبع را فعال کن.</li>
-<li>برنامه را نصب و اجرا کن.</li>
-</ol>
-</section>
+  <section>
+    <h2>⭐ امکانات برنامه</h2>
+    <div class="features">
+      <div class="feature">🎯 تنظیم حساسیت هدشات</div>
+      <div class="feature">📱 پشتیبانی از مدل‌های مختلف گوشی</div>
+      <div class="feature">💾 ذخیره تصویر تنظیمات سنس</div>
+      <div class="feature">🌐 زبان فارسی و انگلیسی</div>
+      <div class="feature">🎮 مناسب Free Fire و Free Fire MAX</div>
+      <div class="feature">⚙️ تنظیم مقادیر از ۰ تا ۲۰۰</div>
+    </div>
+  </section>
 
-<section>
-<h2>🔄 بررسی نسخه جدید</h2>
-<p style="color:#aaa">
-آخرین نسخه برنامه از طریق GitHub بررسی می‌شود.
-برای دریافت نسخه جدید همین صفحه را دوباره باز کن.
-</p>
-</section>
+  <section>
+    <h2>📥 آموزش نصب</h2>
+    <ol class="steps">
+      <li>روی دکمه دانلود برنامه بزن.</li>
+      <li>بعد از دانلود، فایل APK را باز کن.</li>
+      <li>در صورت نیاز اجازه نصب از این منبع را فعال کن.</li>
+      <li>برنامه را نصب و اجرا کن.</li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>🔄 آخرین نسخه</h2>
+    <p style="color:#aaa">
+      برای دریافت آخرین نسخه برنامه همین صفحه را باز کن.
+    </p>
+  </section>
 
 </main>
 
 <footer>
-FREE STYLE SENSI © 2026
-<br>
-ساخته شده برای بازیکنان Free Fire ❤️
+  FREE STYLE SENSI © 2026
+  <br>
+  ساخته شده برای بازیکنان Free Fire ❤️
 </footer>
 
 <script>
-const repo = "dnpurya-star/Downloader-sensi";
+const COUNTER_URL =
+  "https://free-style-counter.dn-purya.workers.dev";
 
-const downloadBtn = document.getElementById("downloadBtn");
+const DOWNLOAD_URL =
+  "https://github.com/dnpurya-star/Downloader-sensi/releases/latest/download/Sensi.apk";
+
 const downloadsEl = document.getElementById("downloads");
-const versionEl = document.getElementById("version");
-const dateEl = document.getElementById("releaseDate");
 const statusEl = document.getElementById("status");
+const downloadBtn = document.getElementById("downloadBtn");
 
-async function loadReleaseInfo(){
+async function updateCounter(){
   try{
     const response = await fetch(
-      `https://api.github.com/repos/${repo}/releases?per_page=100`,
+      COUNTER_URL + "/count",
       {cache:"no-store"}
     );
 
     if(!response.ok){
-      throw new Error("GitHub API: "+response.status);
+      throw new Error("Counter unavailable");
     }
 
-    const releases = await response.json();
+    const data = await response.json();
 
-    if(!Array.isArray(releases) || releases.length===0){
-      downloadsEl.textContent="0";
-      statusEl.textContent="هنوز نسخه‌ای منتشر نشده است.";
-      return;
+    if(typeof data.downloads !== "number"){
+      throw new Error("Invalid counter data");
     }
 
-    let totalDownloads=0;
+    downloadsEl.textContent =
+      data.downloads.toLocaleString("en-US");
 
-    releases.forEach(release=>{
-      (release.assets||[]).forEach(asset=>{
-        if(asset.name.toLowerCase().endsWith(".apk")){
-          totalDownloads += asset.download_count || 0;
-        }
-      });
-    });
-
-    const latest=releases[0];
-
-    downloadsEl.textContent=totalDownloads.toLocaleString("en-US");
-    versionEl.textContent=latest.tag_name||"1.0.0";
-
-    if(latest.published_at){
-      dateEl.textContent=new Date(latest.published_at)
-        .toLocaleDateString("fa-IR");
-    }
-
-    const apk=(latest.assets||[]).find(asset=>
-      asset.name.toLowerCase()==="sensi.apk"
-    );
-
-    if(apk){
-      downloadBtn.href=apk.browser_download_url;
-    }else{
-      statusEl.textContent="فایل Sensi.apk در آخرین Release پیدا نشد.";
-      return;
-    }
-
-    statusEl.textContent="اطلاعات با موفقیت دریافت شد ✓";
+    statusEl.textContent = "شمارنده با موفقیت متصل شد ✓";
 
   }catch(error){
     console.error(error);
-    statusEl.textContent="خطا در دریافت اطلاعات؛ اینترنت را بررسی کن.";
+    downloadsEl.textContent = "—";
+    statusEl.textContent =
+      "اتصال به شمارنده ناموفق بود.";
   }
 }
 
-loadReleaseInfo();
+downloadBtn.addEventListener("click", function(){
+  downloadBtn.disabled = true;
+  downloadBtn.textContent = "در حال انتقال به دانلود...";
+
+  // باز کردن لینک دانلود از طریق Worker
+  window.location.href = COUNTER_URL + "/download";
+
+  setTimeout(function(){
+    downloadBtn.disabled = false;
+    downloadBtn.textContent = "⬇ دانلود برنامه";
+    updateCounter();
+  }, 2500);
+});
+
+updateCounter();
 </script>
 
 </body>
