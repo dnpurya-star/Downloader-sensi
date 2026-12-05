@@ -4,127 +4,165 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#080808">
-<title>FREE STYLE SENSI | دانلود رسمی</title>
+<title>FREE STYLE SENSI</title>
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Tahoma,Arial;background:#080808;color:#fff;line-height:1.8}
-.container{width:92%;max-width:950px;margin:auto}
-header{text-align:center;padding:22px;border-bottom:1px solid #292929}
-.logo{font-size:25px;font-weight:900;color:#ff3030;text-shadow:0 0 15px #ff2020}
-.hero{text-align:center;padding:60px 10px 40px}
-.tag{display:inline-block;border:1px solid #ff3030;color:#ff5555;padding:4px 15px;border-radius:30px;font-size:12px;margin-bottom:20px}
-h1{font-size:clamp(30px,7vw,48px);line-height:1.5}
-h1 span{color:#ff3030;text-shadow:0 0 20px #ff2020}
-.description{color:#aaa;max-width:550px;margin:18px auto 25px}
-.download{display:inline-block;background:#ed2525;color:white;text-decoration:none;padding:13px 35px;border-radius:12px;font-weight:bold;border:0;font-size:16px;cursor:pointer;box-shadow:0 0 22px #ed252555}
-.download:disabled{opacity:.6}
-.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0 35px}
-.stat{background:#141414;border:1px solid #292929;border-radius:14px;padding:18px 8px;text-align:center}
-.stat strong{display:block;font-size:23px;color:#ff3838;direction:ltr}
-.stat small{color:#aaa;font-size:12px}
-section{margin:25px 0;background:#111;border:1px solid #292929;border-radius:16px;padding:24px}
-h2{color:#ff3838;margin-bottom:12px;font-size:20px}
-.features{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-.feature{background:#191919;padding:15px;border-radius:10px;color:#ddd}
-.steps{color:#ccc;padding-right:20px}
-.steps li{margin:8px 0}
-.status{text-align:center;color:#aaa;font-size:12px;margin-top:12px}
-footer{text-align:center;padding:30px 10px;color:#777;font-size:12px}
-@media(max-width:550px){.stats,.features{grid-template-columns:1fr}.hero{padding-top:45px}}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #090909;
+  color: white;
+  font-family: Tahoma, Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 430px;
+  background: #151515;
+  border: 1px solid #292929;
+  border-radius: 22px;
+  padding: 30px 22px;
+  text-align: center;
+  box-shadow: 0 0 30px #ff171722;
+}
+
+.logo {
+  font-size: 35px;
+  font-weight: 900;
+  color: #ff2525;
+  margin-bottom: 12px;
+  text-shadow: 0 0 15px #ff252577;
+}
+
+.subtitle {
+  color: #aaa;
+  font-size: 14px;
+  line-height: 2;
+}
+
+.counter-box {
+  background: #202020;
+  border: 1px solid #383838;
+  border-radius: 15px;
+  padding: 18px;
+  margin: 25px 0;
+}
+
+.counter-title {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.counter {
+  font-size: 35px;
+  font-weight: bold;
+  color: #ff3030;
+  margin-top: 10px;
+}
+
+.download-btn {
+  display: block;
+  width: 100%;
+  background: linear-gradient(135deg, #ff3535, #b90000);
+  color: white;
+  padding: 17px;
+  border-radius: 13px;
+  text-decoration: none;
+  font-size: 17px;
+  font-weight: bold;
+  box-shadow: 0 5px 20px #ff000033;
+  transition: .2s;
+}
+
+.download-btn:active {
+  transform: scale(.97);
+}
+
+.status {
+  color: #888;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+.backup {
+  display: inline-block;
+  color: #ff5555;
+  font-size: 12px;
+  margin-top: 20px;
+  text-decoration: none;
+}
+
+.footer {
+  color: #666;
+  font-size: 11px;
+  margin-top: 28px;
+}
 </style>
 </head>
 
 <body>
-<header>
+
 <div class="container">
-<div class="logo">FREE STYLE SENSI</div>
+
+  <div class="logo">FREE STYLE SENSI</div>
+
+  <div class="subtitle">
+    تنظیمات حرفه‌ای حساسیت فری فایر و فری فایر مکس
+  </div>
+
+  <div class="counter-box">
+    <div class="counter-title">تعداد دانلودها</div>
+    <div class="counter" id="downloads">...</div>
+  </div>
+
+  <a
+    class="download-btn"
+    id="downloadBtn"
+    href="https://free-style-counter.dn-purya.workers.dev/download"
+  >
+    ⬇ دانلود برنامه
+  </a>
+
+  <div class="status" id="status">
+    در حال اتصال به شمارنده...
+  </div>
+
+  <a
+    class="backup"
+    href="https://github.com/dnpurya-star/Downloader-sensi/releases/latest/download/Sensi.apk"
+  >
+    لینک جایگزین دانلود
+  </a>
+
+  <div class="footer">
+    FREE STYLE SENSI © 2026
+  </div>
+
 </div>
-</header>
-
-<main class="container">
-
-<div class="hero">
-<div class="tag">نسخه رسمی برنامه</div>
-<h1>تنظیم حساسیت <span>فری فایر</span></h1>
-
-<p class="description">
-با FREE STYLE SENSI حساسیت مناسب گوشی خودت را پیدا کن
-و تنظیمات مخصوص بازی Free Fire را بساز.
-</p>
-
-<button class="download" id="downloadBtn">
-⬇ دانلود برنامه
-</button>
-
-<div class="status" id="status">در حال اتصال به شمارنده...</div>
-</div>
-
-<div class="stats">
-<div class="stat">
-<strong id="downloads">—</strong>
-<small>تعداد درخواست‌های دانلود</small>
-</div>
-<div class="stat">
-<strong>1.0.0</strong>
-<small>نسخه برنامه</small>
-</div>
-<div class="stat">
-<strong>2026</strong>
-<small>سال انتشار</small>
-</div>
-</div>
-
-<section>
-<h2>⭐ امکانات برنامه</h2>
-<div class="features">
-<div class="feature">🎯 تنظیم حساسیت هدشات</div>
-<div class="feature">📱 پشتیبانی از مدل‌های مختلف گوشی</div>
-<div class="feature">💾 ذخیره تصویر تنظیمات سنس</div>
-<div class="feature">🌐 زبان فارسی و انگلیسی</div>
-<div class="feature">🎮 مناسب Free Fire و Free Fire MAX</div>
-<div class="feature">⚙️ تنظیم مقادیر از ۰ تا ۲۰۰</div>
-</div>
-</section>
-
-<section>
-<h2>📥 آموزش نصب</h2>
-<ol class="steps">
-<li>روی دکمه دانلود برنامه بزن.</li>
-<li>بعد از دانلود، فایل APK را باز کن.</li>
-<li>در صورت نیاز اجازه نصب از این منبع را فعال کن.</li>
-<li>برنامه را نصب و اجرا کن.</li>
-</ol>
-</section>
-
-<section>
-<h2>🔄 دریافت آخرین نسخه</h2>
-<p style="color:#aaa">برای دریافت نسخه جدید همین صفحه را باز کن.</p>
-</section>
-
-</main>
-
-<footer>
-FREE STYLE SENSI © 2026
-<br>
-ساخته شده برای بازیکنان Free Fire ❤️
-</footer>
 
 <script>
-const WORKER = "https://free-style-counter.dn-purya.workers.dev";
+const WORKER =
+  "https://free-style-counter.dn-purya.workers.dev";
 
-const button = document.getElementById("downloadBtn");
 const counter = document.getElementById("downloads");
 const statusText = document.getElementById("status");
 
-async function updateCounter(){
-  try{
-    const response = await fetch(WORKER + "/count?time=" + Date.now(), {
-      cache: "no-store"
-    });
+async function updateCounter() {
+  try {
+    const response = await fetch(
+      WORKER + "/count?t=" + Date.now(),
+      { cache: "no-store" }
+    );
 
-    if(!response.ok) throw new Error("Counter error");
+    if (!response.ok) throw new Error("Counter error");
 
     const data = await response.json();
 
@@ -132,36 +170,18 @@ async function updateCounter(){
       Number(data.downloads).toLocaleString("en-US");
 
     statusText.textContent = "شمارنده فعال است ✓";
-  }catch(error){
-    counter.textContent = "—";
-    statusText.textContent = "خطا در اتصال به شمارنده";
-    console.error(error);
+  } catch (error) {
+    statusText.textContent = "اتصال به شمارنده برقرار نشد";
   }
 }
 
-button.addEventListener("click", async function(){
-  button.disabled = true;
-  button.textContent = "در حال آماده‌سازی دانلود...";
-
-  try{
-    const response = await fetch(WORKER + "/download", {
-      method: "GET",
-      redirect: "manual"
-    });
-
-    // Worker در حالت redirect ممکن است پاسخ opaque بدهد.
-    // به جای دنبال کردن redirect با fetch، از مرورگر برای دانلود استفاده می‌کنیم.
-    window.location.href = WORKER + "/download";
-
-    setTimeout(updateCounter, 3000);
-  }catch(error){
-    statusText.textContent = "خطا در شروع دانلود";
-    button.disabled = false;
-    button.textContent = "⬇ دانلود برنامه";
-  }
-});
-
 updateCounter();
+
+setInterval(updateCounter, 5000);
+
+document.addEventListener("visibilitychange", () => {
+  if (!document.hidden) updateCounter();
+});
 </script>
 
 </body>
